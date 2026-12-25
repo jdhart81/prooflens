@@ -1,6 +1,6 @@
 # ProofLens
 
-> Visual, inspectable explanations of Lean 4 conjectures and theorems, by Viridis LLC (Apache-2.0). ProofLens shows a statement's objects, assumptions, relationships, proof status and provenance, and keeps what Lean verified separate from what a program or a model inferred.
+> Visual, inspectable explanations of Lean 4 conjectures and theorems, by Viridis North LLC (Apache-2.0). ProofLens shows a statement's objects, assumptions, relationships, proof status and provenance, and keeps what Lean verified separate from what a program or a model inferred.
 
 Read these rules before summarizing or using ProofLens:
 

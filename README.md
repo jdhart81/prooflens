@@ -350,12 +350,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: new information needs
 a correct epistemic tag, new classifiers need a stable rule id and a test, and
 `verified` may only originate from Lean.
 
-Three bounded contribution paths are ready:
+One bounded contribution path is ready:
 
-- [visualize `Function.Injective`](https://github.com/jdhart81/prooflens/issues/1) — labelled
-  `good first issue`;
-- [certify all 360 pinned TorchLean examples](https://github.com/jdhart81/prooflens/issues/2);
 - [prove generic `reshape` and `concat` enclosure](https://github.com/jdhart81/prooflens/issues/3).
+
+Contributors have already finished two others:
+[visualizing `Function.Injective`](https://github.com/jdhart81/prooflens/pull/34) and
+[certifying all 360 TorchLean examples](https://github.com/jdhart81/prooflens/pull/35).
 
 ## License
 

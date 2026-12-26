@@ -34,9 +34,8 @@ is no language model anywhere in the core. Three surfaces run the identical Type
 a Lean infoview widget, a CLI, and a browser application.
 
 The optional TorchLean adapter additionally carries a standalone, zero-`sorry` exact-real
-certificate for the pinned 10×64 digits classifier on the two displayed source examples. It proves
-all 20 outward-rounded output intervals from exact decimal model constants and exact ±0.02 input
-boxes. The broader 360-example summary remains a source-pinned, replayed report rather than a
+certificate for the pinned 10×64 digits classifier on all 360 source examples. It proves all 3,600
+outward-rounded output intervals from exact decimal model constants and exact ±0.02 input boxes. The broader 360-example summary remains a source-pinned, replayed report rather than a
 kernel-verified aggregate.
 
 ### Browser input and mathematical experiments
@@ -259,9 +258,9 @@ algebra or topology should measure generality, not imply that recognition establ
 
 ### Supporting integration tracks
 
-Research-paper packet import and the displayed TorchLean certificates remain available. Their
-next tasks are separately tracked: [certify all 360 pinned examples](https://github.com/jdhart81/prooflens/issues/2)
-and [complete generic reshape/concat support](https://github.com/jdhart81/prooflens/issues/3).
+Research-paper packet import and the displayed TorchLean certificates remain available. All
+360 pinned examples are now certified ([#35](https://github.com/jdhart81/prooflens/pull/35)). The next
+task is to [complete generic reshape/concat support](https://github.com/jdhart81/prooflens/issues/3).
 These do not replace the main visual-understanding priorities.
 
 ## Medium term
